@@ -27,7 +27,7 @@ function Get-Count
 {
 	param 
 	(
-		[char[]] $inputs
+		[int[]] $inputs
 	)
 
 	$count = 0
