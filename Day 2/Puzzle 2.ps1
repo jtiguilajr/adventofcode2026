@@ -1,5 +1,5 @@
 #get inputs from txt file and add them into array
-$inputs = @(Get-Content -Path "C:\Users\jtiguila\Downloads\input2.txt" -Raw).ToCharArray()
+$inputs = @(Get-Content -Path "...path..." -Raw).ToCharArray()
 
 #instantiate pointer array
 $pointArr = @()
